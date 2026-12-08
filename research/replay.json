@@ -3,28 +3,40 @@
   "status": "historical_walk_forward_reconstruction_only",
   "data_scope": "two_secondary_publishers_overlap_checked_not_bank_verified",
   "first_recorded_round": 1,
-  "last_recorded_round": 7130,
-  "evaluated_draws": 7129,
+  "last_recorded_round": 7131,
+  "evaluated_draws": 7130,
   "research_straight_hits": 6,
   "reference_straight_hits": 6,
-  "theoretical_uniform_expected_straight_hits": 7.129,
+  "theoretical_uniform_expected_straight_hits": 7.13,
   "research_model_counts": {
-    "uniform": 6776,
+    "uniform": 6777,
     "positional_30_alpha5": 125,
     "positional_100_alpha10": 24,
     "positional_250_alpha20": 204
   },
   "next_research_candidate": {
-    "round": 7131,
+    "round": 7132,
     "draw_date": null,
-    "number": "221",
+    "number": "776",
     "model": "uniform",
-    "training_last_round": 7130,
+    "training_last_round": 7131,
     "status": "research_only_not_issued_not_purchased",
     "officially_verified": false,
     "actual_purchase": false
   },
   "recent_rounds": [
+    {
+      "round": 7131,
+      "draw_date": "2026-12-08",
+      "actual": "153",
+      "data_cutoff_round": 7130,
+      "research_number": "221",
+      "research_model": "uniform",
+      "research_hit": 0,
+      "uniform_number": "221",
+      "uniform_hit": 0,
+      "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+    },
     {
       "round": 7130,
       "draw_date": "2026-12-07",
@@ -312,24 +324,12 @@
       "uniform_number": "369",
       "uniform_hit": 0,
       "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-    },
-    {
-      "round": 7106,
-      "draw_date": "2026-11-03",
-      "actual": "753",
-      "data_cutoff_round": 7105,
-      "research_number": "390",
-      "research_model": "uniform",
-      "research_hit": 0,
-      "uniform_number": "390",
-      "uniform_hit": 0,
-      "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
     }
   ],
   "officially_verified": false,
   "prediction_skill_confirmed": false,
   "production_model_changed": false,
   "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-  "generated_at_jst": "2026-12-08T11:54:42+09:00",
-  "replay_sha256": "ea79ffc1968c5a9ede06d9792300618a39a3513739447e2ca2f7ae77b12e5b72"
+  "generated_at_jst": "2026-12-08T23:06:28+09:00",
+  "replay_sha256": "d76eedec0be2fcd7e515075c4bc8d75344869e9d8aba9b3a5aff05593a1bdd82"
 }
