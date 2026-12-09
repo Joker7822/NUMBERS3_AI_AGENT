@@ -1,42 +1,42 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-09T10:14:19+09:00",
+  "generated_at_jst": "2026-12-10T01:16:48+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
-    "round": 7131,
-    "draw_date": "2026-12-08",
-    "winning_number": "153"
+    "round": 7132,
+    "draw_date": "2026-12-09",
+    "winning_number": "763"
   },
   "verified_draws": 0,
-  "secondary_research_draws": 7131,
+  "secondary_research_draws": 7132,
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-09T10:14:07+09:00",
+    "checked_at_jst": "2026-12-10T01:16:34+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
     "previous_research_rows": 7131,
-    "rakuten_rows": 264,
-    "overlap_count": 264,
+    "rakuten_rows": 265,
+    "overlap_count": 265,
     "official_bank_verified": false,
     "prediction_skill_confirmed": false,
     "production_promotion_allowed": false,
-    "new_research_rows": 0,
-    "github_archive_rows": 7131,
-    "total_research_rows": 7131,
-    "github_archive_response_sha256": "c038026e4e094e300edd23679c34f8133c1f8591de349691a441ac96ad5fb0e2"
+    "new_research_rows": 1,
+    "github_archive_rows": 7132,
+    "total_research_rows": 7132,
+    "github_archive_response_sha256": "a72bb5ee0ba78b6edf98fbd94171bdc0e81f95663e3293f30ae1edc3892d97fc"
   },
   "issued_forecasts": 0,
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-09T10:14:04+09:00",
+    "checked_at_jst": "2026-12-10T01:16:31+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
-    "rakuten_rows": 49,
+    "rakuten_rows": 50,
     "matched_rows_seen": 0,
     "new_verified_rows": 0,
-    "secondary_rows_available": 264,
+    "secondary_rows_available": 265,
     "verified_rows_available": 0,
     "errors": [
       {
@@ -63,28 +63,40 @@
     "status": "historical_walk_forward_reconstruction_only",
     "data_scope": "two_secondary_publishers_overlap_checked_not_bank_verified",
     "first_recorded_round": 1,
-    "last_recorded_round": 7131,
-    "evaluated_draws": 7130,
+    "last_recorded_round": 7132,
+    "evaluated_draws": 7131,
     "research_straight_hits": 6,
     "reference_straight_hits": 6,
-    "theoretical_uniform_expected_straight_hits": 7.13,
+    "theoretical_uniform_expected_straight_hits": 7.131,
     "research_model_counts": {
-      "uniform": 6777,
+      "uniform": 6778,
       "positional_30_alpha5": 125,
       "positional_100_alpha10": 24,
       "positional_250_alpha20": 204
     },
     "next_research_candidate": {
-      "round": 7132,
+      "round": 7133,
       "draw_date": null,
-      "number": "776",
+      "number": "129",
       "model": "uniform",
-      "training_last_round": 7131,
+      "training_last_round": 7132,
       "status": "research_only_not_issued_not_purchased",
       "officially_verified": false,
       "actual_purchase": false
     },
     "recent_rounds": [
+      {
+        "round": 7132,
+        "draw_date": "2026-12-09",
+        "actual": "763",
+        "data_cutoff_round": 7131,
+        "research_number": "776",
+        "research_model": "uniform",
+        "research_hit": 0,
+        "uniform_number": "776",
+        "uniform_hit": 0,
+        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+      },
       {
         "round": 7131,
         "draw_date": "2026-12-08",
@@ -372,30 +384,18 @@
         "uniform_number": "711",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7107,
-        "draw_date": "2026-11-04",
-        "actual": "533",
-        "data_cutoff_round": 7106,
-        "research_number": "369",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "369",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
     ],
     "officially_verified": false,
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-09T10:14:08+09:00",
-    "replay_sha256": "d76eedec0be2fcd7e515075c4bc8d75344869e9d8aba9b3a5aff05593a1bdd82"
+    "generated_at_jst": "2026-12-10T01:16:35+09:00",
+    "replay_sha256": "72c06a083fff322055ba64f445bed34d637d35199b991cf56b74b42bc0e08531"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-09T10:14:18+09:00",
+    "generated_at_jst": "2026-12-10T01:16:47+09:00",
     "queries": 2,
     "sources_found": 10,
     "items": [
@@ -467,9 +467,21 @@
     "status": "search_completed"
   },
   "recent_week": {
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-09",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-10",
     "retrospective_rows": [
+      {
+        "round": 7132,
+        "draw_date": "2026-12-09",
+        "actual": "763",
+        "data_cutoff_round": 7131,
+        "research_number": "776",
+        "research_model": "uniform",
+        "research_hit": 0,
+        "uniform_number": "776",
+        "uniform_hit": 0,
+        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+      },
       {
         "round": 7131,
         "draw_date": "2026-12-08",
@@ -503,18 +515,6 @@
         "research_model": "uniform",
         "research_hit": 0,
         "uniform_number": "409",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7128,
-        "draw_date": "2026-12-03",
-        "actual": "374",
-        "data_cutoff_round": 7127,
-        "research_number": "786",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "786",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
