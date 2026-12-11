@@ -3,10 +3,10 @@
   "status": "two_secondary_publishers_overlap_checked_not_bank_verified",
   "official_bank_verified": false,
   "production_promotion_allowed": false,
-  "overlap_count": 266,
-  "updated_at_jst": "2026-12-11T08:54:39+09:00",
+  "overlap_count": 267,
+  "updated_at_jst": "2026-12-12T01:14:02+09:00",
   "github_archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
-  "github_archive_sha256": "1c194e7737efab38988ef9c81a97da3c1f29011807f38b17140d92c977030e11",
+  "github_archive_sha256": "a440126ae97823d10588408a90ce19b72e9a628ee2d5b9291325591d8eb4ea52",
   "source_independence_proven": false,
   "rows": [
     {
@@ -35673,6 +35673,11 @@
       "round": 7133,
       "draw_date": "2026-12-10",
       "winning_number": "888"
+    },
+    {
+      "round": 7134,
+      "draw_date": "2026-12-11",
+      "winning_number": "518"
     }
   ]
 }
