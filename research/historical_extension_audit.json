@@ -1,16 +1,16 @@
 {
   "product": "Numbers3",
   "status": "extended_secondary_history_not_officially_verified",
-  "checked_at_jst": "2026-12-15T15:25:19+09:00",
+  "checked_at_jst": "2026-12-16T11:53:01+09:00",
   "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
-  "previous_research_rows": 7134,
-  "rakuten_rows": 268,
-  "overlap_count": 268,
+  "previous_research_rows": 7135,
+  "rakuten_rows": 269,
+  "overlap_count": 269,
   "official_bank_verified": false,
   "prediction_skill_confirmed": false,
   "production_promotion_allowed": false,
   "new_research_rows": 1,
-  "github_archive_rows": 7135,
-  "total_research_rows": 7135,
-  "github_archive_response_sha256": "5ebb4e2044d01cc40a57f973d3f9a32461d30cbc89bafc268abc759d28b526ca"
+  "github_archive_rows": 7136,
+  "total_research_rows": 7136,
+  "github_archive_response_sha256": "429e9f4d26f6978353640e25aaf300b627c4741430c570806f5ef772cbab4fdb"
 }
