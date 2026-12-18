@@ -1,7 +1,7 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-19T01:41:01+09:00",
+  "generated_at_jst": "2026-12-19T06:01:11+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
     "round": 7139,
@@ -13,15 +13,15 @@
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-19T01:40:43+09:00",
+    "checked_at_jst": "2026-12-19T06:00:58+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
-    "previous_research_rows": 7138,
+    "previous_research_rows": 7139,
     "rakuten_rows": 272,
     "overlap_count": 272,
     "official_bank_verified": false,
     "prediction_skill_confirmed": false,
     "production_promotion_allowed": false,
-    "new_research_rows": 1,
+    "new_research_rows": 0,
     "github_archive_rows": 7139,
     "total_research_rows": 7139,
     "github_archive_response_sha256": "f3fe22efffbda2be98dd77ecbc7f84c2294266e0fe3a59e114867bd108e9e426"
@@ -30,7 +30,7 @@
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-19T01:40:10+09:00",
+    "checked_at_jst": "2026-12-19T06:00:25+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
     "rakuten_rows": 57,
@@ -390,12 +390,12 @@
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-19T01:40:43+09:00",
+    "generated_at_jst": "2026-12-19T06:00:58+09:00",
     "replay_sha256": "65123d0403e0c79e57b212b9183e386f7b0d7a59ceb6cbae263e6dd2694bac7f"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-19T01:40:57+09:00",
+    "generated_at_jst": "2026-12-19T06:01:09+09:00",
     "queries": 2,
     "sources_found": 10,
     "items": [
