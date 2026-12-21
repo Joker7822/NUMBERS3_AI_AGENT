@@ -1,7 +1,7 @@
 {
   "product": "Numbers3",
   "status": "single_rakuten_publisher_not_officially_verified",
-  "updated_at_jst": "2026-12-19T01:40:10+09:00",
+  "updated_at_jst": "2026-12-22T03:46:23+09:00",
   "rows": [
     {
       "round": 6868,
@@ -1362,6 +1362,11 @@
       "round": 7139,
       "draw_date": "2026-12-18",
       "winning_number": "689"
+    },
+    {
+      "round": 7140,
+      "draw_date": "2026-12-21",
+      "winning_number": "892"
     }
   ],
   "official_draw_verified": false,
