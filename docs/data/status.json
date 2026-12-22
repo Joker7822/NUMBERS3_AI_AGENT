@@ -1,42 +1,42 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-22T18:58:41+09:00",
+  "generated_at_jst": "2026-12-23T02:58:26+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
-    "round": 7140,
-    "draw_date": "2026-12-21",
-    "winning_number": "892"
+    "round": 7141,
+    "draw_date": "2026-12-22",
+    "winning_number": "370"
   },
   "verified_draws": 0,
-  "secondary_research_draws": 7140,
+  "secondary_research_draws": 7141,
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-22T18:58:24+09:00",
+    "checked_at_jst": "2026-12-23T02:58:01+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
     "previous_research_rows": 7140,
-    "rakuten_rows": 273,
-    "overlap_count": 273,
+    "rakuten_rows": 274,
+    "overlap_count": 274,
     "official_bank_verified": false,
     "prediction_skill_confirmed": false,
     "production_promotion_allowed": false,
-    "new_research_rows": 0,
-    "github_archive_rows": 7140,
-    "total_research_rows": 7140,
-    "github_archive_response_sha256": "6777daecdf205070221df711aaa138f0b0e65ccf54aaa6f72aa20b398b9c34f3"
+    "new_research_rows": 1,
+    "github_archive_rows": 7141,
+    "total_research_rows": 7141,
+    "github_archive_response_sha256": "0fa73b16dff7a839c4343803556b284a57f1f8ad8ac32cc8b5945fbb81ed4e2e"
   },
   "issued_forecasts": 0,
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-22T18:57:52+09:00",
+    "checked_at_jst": "2026-12-23T02:57:27+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
-    "rakuten_rows": 58,
+    "rakuten_rows": 59,
     "matched_rows_seen": 0,
     "new_verified_rows": 0,
-    "secondary_rows_available": 273,
+    "secondary_rows_available": 274,
     "verified_rows_available": 0,
     "errors": [
       {
@@ -63,28 +63,40 @@
     "status": "historical_walk_forward_reconstruction_only",
     "data_scope": "two_secondary_publishers_overlap_checked_not_bank_verified",
     "first_recorded_round": 1,
-    "last_recorded_round": 7140,
-    "evaluated_draws": 7139,
+    "last_recorded_round": 7141,
+    "evaluated_draws": 7140,
     "research_straight_hits": 6,
     "reference_straight_hits": 6,
-    "theoretical_uniform_expected_straight_hits": 7.139,
+    "theoretical_uniform_expected_straight_hits": 7.14,
     "research_model_counts": {
-      "uniform": 6786,
+      "uniform": 6787,
       "positional_30_alpha5": 125,
       "positional_100_alpha10": 24,
       "positional_250_alpha20": 204
     },
     "next_research_candidate": {
-      "round": 7141,
+      "round": 7142,
       "draw_date": null,
-      "number": "195",
+      "number": "656",
       "model": "uniform",
-      "training_last_round": 7140,
+      "training_last_round": 7141,
       "status": "research_only_not_issued_not_purchased",
       "officially_verified": false,
       "actual_purchase": false
     },
     "recent_rounds": [
+      {
+        "round": 7141,
+        "draw_date": "2026-12-22",
+        "actual": "370",
+        "data_cutoff_round": 7140,
+        "research_number": "195",
+        "research_model": "uniform",
+        "research_hit": 0,
+        "uniform_number": "195",
+        "uniform_hit": 0,
+        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+      },
       {
         "round": 7140,
         "draw_date": "2026-12-21",
@@ -372,32 +384,20 @@
         "uniform_number": "271",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7116,
-        "draw_date": "2026-11-17",
-        "actual": "069",
-        "data_cutoff_round": 7115,
-        "research_number": "290",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "290",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
     ],
     "officially_verified": false,
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-22T18:58:25+09:00",
-    "replay_sha256": "e7a9ea9376cbc80dd026edd6b21b2fb2738389bda6a4215a8bfb75718272334c"
+    "generated_at_jst": "2026-12-23T02:58:01+09:00",
+    "replay_sha256": "03f9441cc94e43f39ac4f9a9ead8fe19df50013b7c2e0632b9338a1d81587834"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-22T18:58:35+09:00",
+    "generated_at_jst": "2026-12-23T02:58:16+09:00",
     "queries": 2,
-    "sources_found": 10,
+    "sources_found": 9,
     "items": [
       {
         "doi": "10.5040/9781718219342.ch-014",
@@ -427,12 +427,6 @@
         "doi": "10.5705/ss.202025.0042",
         "title": "Sequential Multiple Testing of Multiple Composite Hypotheses: an Asymptotic Optimality Theory with General Information Functions",
         "url": "https://doi.org/10.5705/ss.202025.0042",
-        "hypothesis_only": true
-      },
-      {
-        "doi": "10.15556/ijsim.04.03.001",
-        "title": "The Development of Loyalty with Online Services Customers",
-        "url": "https://doi.org/10.15556/ijsim.04.03.001",
         "hypothesis_only": true
       },
       {
@@ -467,9 +461,21 @@
     "status": "search_completed"
   },
   "recent_week": {
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-22",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-23",
     "retrospective_rows": [
+      {
+        "round": 7141,
+        "draw_date": "2026-12-22",
+        "actual": "370",
+        "data_cutoff_round": 7140,
+        "research_number": "195",
+        "research_model": "uniform",
+        "research_hit": 0,
+        "uniform_number": "195",
+        "uniform_hit": 0,
+        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+      },
       {
         "round": 7140,
         "draw_date": "2026-12-21",
@@ -503,18 +509,6 @@
         "research_model": "uniform",
         "research_hit": 0,
         "uniform_number": "162",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7137,
-        "draw_date": "2026-12-16",
-        "actual": "183",
-        "data_cutoff_round": 7136,
-        "research_number": "747",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "747",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
