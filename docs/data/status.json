@@ -1,7 +1,7 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-27T01:49:39+09:00",
+  "generated_at_jst": "2026-12-27T05:43:25+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
     "round": 7144,
@@ -13,7 +13,7 @@
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-27T01:49:14+09:00",
+    "checked_at_jst": "2026-12-27T05:43:07+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
     "previous_research_rows": 7144,
     "rakuten_rows": 277,
@@ -30,7 +30,7 @@
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-27T01:48:41+09:00",
+    "checked_at_jst": "2026-12-27T05:42:35+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
     "rakuten_rows": 62,
@@ -390,12 +390,12 @@
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-27T01:49:14+09:00",
+    "generated_at_jst": "2026-12-27T05:43:08+09:00",
     "replay_sha256": "864a2b753aa7807d3e4fea5bd5df7aef5d979e4d46e997f2a657a9597c3365d5"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-27T01:49:29+09:00",
+    "generated_at_jst": "2026-12-27T05:43:22+09:00",
     "queries": 2,
     "sources_found": 10,
     "items": [
@@ -436,6 +436,12 @@
         "hypothesis_only": true
       },
       {
+        "doi": "10.15556/ijsim.02.03.001",
+        "title": "Understanding Online News: Uses and Gratifications of Mainstream News Sites and Social Media",
+        "url": "https://doi.org/10.15556/ijsim.02.03.001",
+        "hypothesis_only": true
+      },
+      {
         "doi": "10.15556/ijiim.02.01.003",
         "title": "Learner profiles and the process of Learning in the Higher Educational Context",
         "url": "https://doi.org/10.15556/ijiim.02.01.003",
@@ -451,12 +457,6 @@
         "doi": "10.18535/ijetst/v3i08.10",
         "title": "Contour Based Real Time Multiple Object Tracking",
         "url": "https://doi.org/10.18535/ijetst/v3i08.10",
-        "hypothesis_only": true
-      },
-      {
-        "doi": "10.20431/2349-0381.0303002",
-        "title": "Availability and Utilization of Tools and Equipment for Teaching and Learning Garment Making Trade in the Senior Secondary Schools in Edo State",
-        "url": "https://doi.org/10.20431/2349-0381.0303002",
         "hypothesis_only": true
       }
     ],
