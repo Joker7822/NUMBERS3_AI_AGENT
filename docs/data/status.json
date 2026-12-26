@@ -1,7 +1,7 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-26T06:54:01+09:00",
+  "generated_at_jst": "2026-12-26T11:51:09+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
     "round": 7144,
@@ -13,7 +13,7 @@
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-26T06:53:45+09:00",
+    "checked_at_jst": "2026-12-26T11:50:47+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
     "previous_research_rows": 7144,
     "rakuten_rows": 277,
@@ -30,7 +30,7 @@
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-26T06:53:13+09:00",
+    "checked_at_jst": "2026-12-26T11:50:13+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
     "rakuten_rows": 62,
@@ -390,12 +390,12 @@
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-26T06:53:46+09:00",
+    "generated_at_jst": "2026-12-26T11:50:48+09:00",
     "replay_sha256": "864a2b753aa7807d3e4fea5bd5df7aef5d979e4d46e997f2a657a9597c3365d5"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-26T06:53:54+09:00",
+    "generated_at_jst": "2026-12-26T11:51:02+09:00",
     "queries": 2,
     "sources_found": 10,
     "items": [
