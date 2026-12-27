@@ -1,7 +1,7 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-27T23:24:55+09:00",
+  "generated_at_jst": "2026-12-28T04:32:17+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
     "round": 7144,
@@ -13,7 +13,7 @@
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-27T23:24:39+09:00",
+    "checked_at_jst": "2026-12-28T04:32:01+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
     "previous_research_rows": 7144,
     "rakuten_rows": 277,
@@ -30,7 +30,7 @@
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-27T23:24:08+09:00",
+    "checked_at_jst": "2026-12-28T04:31:27+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
     "rakuten_rows": 62,
@@ -390,12 +390,12 @@
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-27T23:24:40+09:00",
+    "generated_at_jst": "2026-12-28T04:32:01+09:00",
     "replay_sha256": "864a2b753aa7807d3e4fea5bd5df7aef5d979e4d46e997f2a657a9597c3365d5"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-27T23:24:48+09:00",
+    "generated_at_jst": "2026-12-28T04:32:11+09:00",
     "queries": 2,
     "sources_found": 10,
     "items": [
@@ -467,8 +467,8 @@
     "status": "search_completed"
   },
   "recent_week": {
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-27",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-28",
     "retrospective_rows": [
       {
         "round": 7144,
@@ -515,18 +515,6 @@
         "research_model": "uniform",
         "research_hit": 0,
         "uniform_number": "195",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7140,
-        "draw_date": "2026-12-21",
-        "actual": "892",
-        "data_cutoff_round": 7139,
-        "research_number": "564",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "564",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
