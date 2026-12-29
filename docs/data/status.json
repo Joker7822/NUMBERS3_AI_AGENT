@@ -1,42 +1,42 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-29T12:33:37+09:00",
+  "generated_at_jst": "2026-12-29T22:25:16+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
-    "round": 7145,
-    "draw_date": "2026-12-28",
-    "winning_number": "477"
+    "round": 7146,
+    "draw_date": "2026-12-29",
+    "winning_number": "115"
   },
   "verified_draws": 0,
-  "secondary_research_draws": 7145,
+  "secondary_research_draws": 7146,
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-29T12:33:17+09:00",
+    "checked_at_jst": "2026-12-29T22:24:49+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
     "previous_research_rows": 7145,
-    "rakuten_rows": 278,
-    "overlap_count": 278,
+    "rakuten_rows": 279,
+    "overlap_count": 279,
     "official_bank_verified": false,
     "prediction_skill_confirmed": false,
     "production_promotion_allowed": false,
-    "new_research_rows": 0,
-    "github_archive_rows": 7145,
-    "total_research_rows": 7145,
-    "github_archive_response_sha256": "5fb2c5a26dd14ebcd227f5936d668875f6487251e25dfcd36f2555b6fc1e6e25"
+    "new_research_rows": 1,
+    "github_archive_rows": 7146,
+    "total_research_rows": 7146,
+    "github_archive_response_sha256": "5b9e6c9cec80317b4eb7c4536c867d31818de4ffc1371ff9ec6572779faa61af"
   },
   "issued_forecasts": 0,
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-29T12:32:45+09:00",
+    "checked_at_jst": "2026-12-29T22:24:17+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
-    "rakuten_rows": 63,
+    "rakuten_rows": 64,
     "matched_rows_seen": 0,
     "new_verified_rows": 0,
-    "secondary_rows_available": 278,
+    "secondary_rows_available": 279,
     "verified_rows_available": 0,
     "errors": [
       {
@@ -63,28 +63,40 @@
     "status": "historical_walk_forward_reconstruction_only",
     "data_scope": "two_secondary_publishers_overlap_checked_not_bank_verified",
     "first_recorded_round": 1,
-    "last_recorded_round": 7145,
-    "evaluated_draws": 7144,
+    "last_recorded_round": 7146,
+    "evaluated_draws": 7145,
     "research_straight_hits": 6,
     "reference_straight_hits": 6,
-    "theoretical_uniform_expected_straight_hits": 7.144,
+    "theoretical_uniform_expected_straight_hits": 7.145,
     "research_model_counts": {
-      "uniform": 6791,
+      "uniform": 6792,
       "positional_30_alpha5": 125,
       "positional_100_alpha10": 24,
       "positional_250_alpha20": 204
     },
     "next_research_candidate": {
-      "round": 7146,
+      "round": 7147,
       "draw_date": null,
-      "number": "743",
+      "number": "869",
       "model": "uniform",
-      "training_last_round": 7145,
+      "training_last_round": 7146,
       "status": "research_only_not_issued_not_purchased",
       "officially_verified": false,
       "actual_purchase": false
     },
     "recent_rounds": [
+      {
+        "round": 7146,
+        "draw_date": "2026-12-29",
+        "actual": "115",
+        "data_cutoff_round": 7145,
+        "research_number": "743",
+        "research_model": "uniform",
+        "research_hit": 0,
+        "uniform_number": "743",
+        "uniform_hit": 0,
+        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+      },
       {
         "round": 7145,
         "draw_date": "2026-12-28",
@@ -372,63 +384,21 @@
         "uniform_number": "845",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7121,
-        "draw_date": "2026-11-24",
-        "actual": "863",
-        "data_cutoff_round": 7120,
-        "research_number": "933",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "933",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
     ],
     "officially_verified": false,
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-29T12:33:17+09:00",
-    "replay_sha256": "de8df6149fcc059f5c794ef04bb312fc3a9e8b80f76277bf8e520df508e5de92"
+    "generated_at_jst": "2026-12-29T22:24:49+09:00",
+    "replay_sha256": "fc4da2defe2899b633cbc025a7e5fe0e8de5a98017220ddaf49e8d41a7e9f8ce"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-29T12:33:28+09:00",
+    "generated_at_jst": "2026-12-29T22:25:00+09:00",
     "queries": 2,
-    "sources_found": 10,
+    "sources_found": 5,
     "items": [
-      {
-        "doi": "10.5040/9781718219342.ch-014",
-        "title": "Scoring Systems",
-        "url": "https://doi.org/10.5040/9781718219342.ch-014",
-        "hypothesis_only": true
-      },
-      {
-        "doi": "10.1353/mni.2081.0010",
-        "title": "Outcasts of Empire: Japan’s Rule on Taiwan’s “Savage Border,” 1874–1945 by Paul D. Barclay",
-        "url": "https://doi.org/10.1353/mni.2081.0010",
-        "hypothesis_only": true
-      },
-      {
-        "doi": "10.1515/9780748672776-075",
-        "title": "INDEX OF PROPER NAMES",
-        "url": "https://doi.org/10.1515/9780748672776-075",
-        "hypothesis_only": true
-      },
-      {
-        "doi": "10.3917/e.gmp.pr1.0022",
-        "title": "CSR communication and financial performance : the moderating role of public authorities and the rule of law",
-        "url": "https://doi.org/10.3917/e.gmp.pr1.0022",
-        "hypothesis_only": true
-      },
-      {
-        "doi": "10.5705/ss.202025.0042",
-        "title": "Sequential Multiple Testing of Multiple Composite Hypotheses: an Asymptotic Optimality Theory with General Information Functions",
-        "url": "https://doi.org/10.5705/ss.202025.0042",
-        "hypothesis_only": true
-      },
       {
         "doi": "10.15556/ijsim.04.03.001",
         "title": "The Development of Loyalty with Online Services Customers",
@@ -460,7 +430,12 @@
         "hypothesis_only": true
       }
     ],
-    "errors": [],
+    "errors": [
+      {
+        "topic": "sequential probability forecasting proper scoring rule",
+        "reason": "TimeoutError"
+      }
+    ],
     "external_code_executed": false,
     "search_results_changed_model_weights": false,
     "prediction_skill_confirmed": false,
@@ -470,6 +445,18 @@
     "start_date": "2026-12-23",
     "end_date": "2026-12-29",
     "retrospective_rows": [
+      {
+        "round": 7146,
+        "draw_date": "2026-12-29",
+        "actual": "115",
+        "data_cutoff_round": 7145,
+        "research_number": "743",
+        "research_model": "uniform",
+        "research_hit": 0,
+        "uniform_number": "743",
+        "uniform_hit": 0,
+        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
+      },
       {
         "round": 7145,
         "draw_date": "2026-12-28",
