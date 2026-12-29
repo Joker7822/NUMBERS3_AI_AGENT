@@ -330,6 +330,6 @@
   "prediction_skill_confirmed": false,
   "production_model_changed": false,
   "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-  "generated_at_jst": "2026-12-29T04:55:50+09:00",
+  "generated_at_jst": "2026-12-29T12:33:17+09:00",
   "replay_sha256": "de8df6149fcc059f5c794ef04bb312fc3a9e8b80f76277bf8e520df508e5de92"
 }
