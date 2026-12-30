@@ -1,12 +1,12 @@
 {
   "product": "Numbers3",
-  "checked_at_jst": "2026-12-30T12:21:54+09:00",
+  "checked_at_jst": "2026-12-30T21:39:44+09:00",
   "status": "secondary_only_not_officially_verified",
   "bank_rows": 0,
-  "rakuten_rows": 64,
+  "rakuten_rows": 65,
   "matched_rows_seen": 0,
   "new_verified_rows": 0,
-  "secondary_rows_available": 279,
+  "secondary_rows_available": 280,
   "verified_rows_available": 0,
   "errors": [
     {
