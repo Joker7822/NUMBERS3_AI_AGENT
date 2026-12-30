@@ -1,7 +1,7 @@
 {
   "version": "numbers3-dashboard-v1",
   "product": "Numbers3",
-  "generated_at_jst": "2026-12-30T21:40:36+09:00",
+  "generated_at_jst": "2026-12-31T05:09:14+09:00",
   "latest_verified_draw": null,
   "latest_secondary_draw": {
     "round": 7147,
@@ -13,15 +13,15 @@
   "research_historical_extension": {
     "product": "Numbers3",
     "status": "extended_secondary_history_not_officially_verified",
-    "checked_at_jst": "2026-12-30T21:40:15+09:00",
+    "checked_at_jst": "2026-12-31T05:08:59+09:00",
     "archive_url": "https://hazimekom.github.io/numbers4-api/api/v2/games/numbers3/draws.min.json",
-    "previous_research_rows": 7146,
+    "previous_research_rows": 7147,
     "rakuten_rows": 280,
     "overlap_count": 280,
     "official_bank_verified": false,
     "prediction_skill_confirmed": false,
     "production_promotion_allowed": false,
-    "new_research_rows": 1,
+    "new_research_rows": 0,
     "github_archive_rows": 7147,
     "total_research_rows": 7147,
     "github_archive_response_sha256": "cf9191780085a55546a3da867d911cc25dbff2b8b7575e1c8e4f1573929ffb8c"
@@ -30,7 +30,7 @@
   "formally_graded_forecasts": 0,
   "source_audit": {
     "product": "Numbers3",
-    "checked_at_jst": "2026-12-30T21:39:44+09:00",
+    "checked_at_jst": "2026-12-31T05:08:25+09:00",
     "status": "secondary_only_not_officially_verified",
     "bank_rows": 0,
     "rakuten_rows": 65,
@@ -390,12 +390,12 @@
     "prediction_skill_confirmed": false,
     "production_model_changed": false,
     "interpretation": "Retrospective selection repeatedly uses historical cohorts; no independent prospective evidence.",
-    "generated_at_jst": "2026-12-30T21:40:15+09:00",
+    "generated_at_jst": "2026-12-31T05:08:59+09:00",
     "replay_sha256": "daea6c4ebbad6420d71857f0c2cf53ba782ac0b86b5d891600f9557c28bb6f2d"
   },
   "academic_discovery": {
     "version": "numbers3-academic-discovery-v1",
-    "generated_at_jst": "2026-12-30T21:40:24+09:00",
+    "generated_at_jst": "2026-12-31T05:09:11+09:00",
     "queries": 2,
     "sources_found": 10,
     "items": [
@@ -467,8 +467,8 @@
     "status": "search_completed"
   },
   "recent_week": {
-    "start_date": "2026-12-24",
-    "end_date": "2026-12-30",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-31",
     "retrospective_rows": [
       {
         "round": 7147,
@@ -515,18 +515,6 @@
         "research_model": "uniform",
         "research_hit": 0,
         "uniform_number": "242",
-        "uniform_hit": 0,
-        "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
-      },
-      {
-        "round": 7143,
-        "draw_date": "2026-12-24",
-        "actual": "039",
-        "data_cutoff_round": 7142,
-        "research_number": "211",
-        "research_model": "uniform",
-        "research_hit": 0,
-        "uniform_number": "211",
         "uniform_hit": 0,
         "source_status": "two_secondary_publishers_overlap_checked_not_bank_verified"
       }
